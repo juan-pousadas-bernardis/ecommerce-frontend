@@ -32,7 +32,7 @@ Esta entrega final integra el frontend en **React + Vite** con nuestro backend p
 
 ```bash
 # 1. Clonar el repositorio
-git clone <URL_DE_TU_REPO_ECOMMERCE_FRONTEND>
+git clone https://github.com/juan-pousadas-bernardis/ecommerce-frontend
 
 # 2. Ingresar al directorio del proyecto
 cd ecommerce-frontend
